@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Student Service Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">StudentPortal (Admin)</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Form Submissions</h1>
+        <p style="margin-bottom: 2rem;">Manage student inquiries from the contact form.</p>
+        
+        <table id="submissionsTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Message</th>
+                    <th>Date Received</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Submissions will be dynamically loaded here by script.js -->
+                <tr>
+                    <td colspan="4" style="text-align: center;">Loading submissions...</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Service Portal Admin Panel.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

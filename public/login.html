@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Service Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">StudentPortal</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Admin Login</h1>
+        <p style="text-align: center; margin-bottom: 2rem;">Access the administrative dashboard.</p>
+        
+        <!-- Note: This is a UI-only login for the practical exam as per requirements -->
+        <form onsubmit="event.preventDefault(); window.location.href='admin.html';">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="admin" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit">Login</button>
+            <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">Hint: Click login to access Admin page.</p>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Service Portal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

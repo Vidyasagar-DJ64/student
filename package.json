@@ -1,0 +1,12 @@
+{
+  "name": "student-service-portal",
+  "version": "1.0.0",
+  "description": "Student Service Portal Application",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
